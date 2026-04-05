@@ -1,0 +1,125 @@
+body{
+    margin: 20px;
+    text-align: center;
+    font-family: 'Happy Monkey',  cursive;
+    background:  linear-gradient(#a2d2ff, pink,rgb(236, 217, 221));
+    color:#ffffff;
+   
+}
+
+#pic{
+    border-radius: 50%;
+    width:150px;
+    height: 150px;
+    border: 5px solid  #EFB0C9;
+}
+
+h1,h2,h4,p{
+    text-shadow: 0px 0px 10px black;
+}
+
+
+#header{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+#bday-date{
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin: 10px;
+    background:#EFB0C9 ;
+    border: 1 px solid black;
+    align-items: center;
+
+}
+
+#bday-age{
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin: 10px;  
+    background:#EFB0C9 ;
+    border: 1 px solid black;
+    align-items: center;
+}
+
+.mood{
+    margin-bottom: 10px;
+}
+
+.step{
+  margin-top: 0;
+}
+
+.gift-section{
+    margin-top:  50px;
+}
+
+.gift_cover{
+    width: 400px;
+    height: 400px;
+    border:6px solid white;
+    border-radius: 10px;
+    background-image: url(images/gift6.jpeg);
+    background-size: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#me_happy:hover{
+    background-image: url(images/debs4.jpg);
+}
+
+#you_happy:hover{
+    background-image: url(images/WhatsApp\ Image\ 2025-03-21\ at\ 12.36.47_8431f3d2.jpg);
+}
+
+a{
+    font-style: italic;
+    color: rgb(107, 43, 43);
+    font-size: inherit;
+}
+#footer{
+    margin: 40px auto 20px;
+    font-size: inherit;
+    width: 400px;
+    
+}
+
+
+
+body {
+    font-size: 20px;
+}
+
+caption {
+    margin-bottom: 14px;
+    font-size: 30px;
+    
+}
+
+th {
+    background-color: #374d7c;
+    color: #fff; 
+}
+
+table{
+    border-radius: 5px;
+    margin: 0 auto;
+}
+
+td {
+    background-color: #fdf289;
+}
+
+td, th {
+    padding: 10px 20px;
+}
+
+tfoot td{
+    background-color: #46edc8;
+    text-align: center;
+}
